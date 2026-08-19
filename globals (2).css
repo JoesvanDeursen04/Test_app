@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0a0b1f;
+  --color-surface: #141628;
+  --color-surface-2: #1c1f38;
+  --color-orange: #ff7a1a;
+  --color-orange-glow: #ff9640;
+  --color-paper: #f5f4f0;
+  --color-mist: #8890a6;
+  --color-green: #4ade80;
+  --color-danger: #ff5a5f;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-space-mono), ui-monospace, "SFMono-Regular", monospace;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+.glow-orange {
+  box-shadow: 0 0 24px color-mix(in srgb, var(--color-orange) 55%, transparent);
+}
+
+.glow-text {
+  text-shadow: 0 0 20px color-mix(in srgb, currentColor 50%, transparent);
+}
+
+/* Podium/pedestal shape used on the team-selection screen -- a plain CSS
+   trapezoid so it doesn't need an image asset. */
+.podium-shape {
+  clip-path: polygon(15% 0%, 85% 0%, 100% 100%, 0% 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,26 @@
+# Core API
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.9
+pydantic-settings>=2.6
+email-validator>=2.2
+
+# Database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+alembic>=1.14
+
+# Auth
+python-jose[cryptography]>=3.3
+passlib[bcrypt]>=1.7
+python-multipart>=0.0.12
+
+# Config
+python-dotenv>=1.0
+
+# Data ingestion (Step 3 - PDF/Excel results parsing + fuzzy skater/race
+# name matching)
+pdfplumber>=0.11
+openpyxl>=3.1
+pandas>=2.2
+rapidfuzz>=3.0
